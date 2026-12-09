@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { KineticName } from "@/components/kinetic-name";
 import { readIntro } from "@/lib/intro";
 
@@ -20,7 +21,12 @@ export default async function HomePage() {
 
         <nav className="intro-links" aria-label="Elsewhere">
           {intro.links.map((link) => (
-            link.href ? (
+            link.href?.startsWith("/") ? (
+              <Link key={link.href} href={link.href}>
+                {link.label}
+                <span aria-hidden="true">→</span>
+              </Link>
+            ) : link.href ? (
               <a key={link.href} href={link.href}>
                 {link.label}
                 <span aria-hidden="true">↗</span>

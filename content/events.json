@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "design-engineering-panel",
+    "title": "Design Engineering Panel: Where Craft Meets Code",
+    "kicker": "Tech@NYU Panel",
+    "date": "2026-10-08",
+    "location": "NYU Stern",
+    "blurb": "Design engineers from Google, Block and DAIR on what the field is and how to break in.",
+    "poster": { "background": "#ff5a2c", "ink": "#16140f", "motif": "circle" }
+  },
+  {
+    "slug": "openai-agents-workshop",
+    "title": "Build & Research with Agents",
+    "kicker": "OpenAI × Tech@NYU",
+    "date": "2026-10-06",
+    "location": "NYU",
+    "blurb": "A hands-on agents workshop with OpenAI: a live demo, an hour of building, then demos.",
+    "poster": { "background": "#111311", "ink": "#f3f1ea", "motif": "grid" }
+  },
+  {
+    "slug": "notion-builder-os",
+    "title": "Builder OS Workshop",
+    "kicker": "Notion × Tech@NYU",
+    "date": "2026-09-29",
+    "location": "NYU",
+    "blurb": "A Notion workshop on building your own operating system, with build time and demos.",
+    "poster": { "background": "#f7f5ef", "ink": "#16140f", "motif": "stripes" }
+  },
+  {
+    "slug": "hackdays",
+    "title": "Hackdays",
+    "kicker": "Tech@NYU",
+    "date": "2026-09-22",
+    "location": "NYU",
+    "blurb": "Matcha, an hour of building with the e-board on hand, and open demos to close.",
+    "poster": { "background": "#246b4e", "ink": "#f3f1ea", "motif": "arcs" }
+  }
+]
