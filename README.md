@@ -17,16 +17,16 @@ The page intentionally supports a small Markdown subset: one top-level heading, 
 
 ### Events
 
-`/events` shows a cover flow of events from `content/events.json`, newest first, with a list of all of them underneath. Each entry takes:
+`/events` reads one Markdown file per event from `content/events/`. To add one:
 
-- `slug`, `title`, `date` (`YYYY-MM-DD`): required
-- `kicker`: the small line above the title, e.g. `OpenAI × Tech@NYU`
-- `location`, `blurb`: shown under the focused cover
-- `href`: the Luma page; the focused cover and its title link there
-- `image`: cover art in `public/`, e.g. `/events/hackdays.png`. Square images work best.
-- `poster`: without an `image`, a poster is generated from the title and date. Set its `background`, `ink` and `motif` (`circle`, `grid`, `stripes` or `arcs`).
+1. Copy `content/events/_template.md` to a new file such as `content/events/spring-kickoff.md` (the file name becomes the event's id).
+2. Fill in `title` and `date` (`YYYY-MM-DD`). Everything else is optional: `tag` (e.g. `OpenAI × Tech@NYU`), `location`, `link` (the Luma page) and `image`.
+3. Write the writeup under the `---` block: two or three sentences on what it was and how it went.
+4. Set `featured: true` to put it in the cover flow at the top. Every event is always in the list below, grouped by semester. If nothing is featured, the cover flow shows everything.
 
-An event dated today or later is labelled "Hosting soon".
+Cover art goes in `public/events/`; then `image: spring-kickoff.jpg`. Square images work best. Without an image, a poster is generated from the title and date, with a colour and pattern picked from the file name; set `color` and `motif` to choose them. `draft: true` hides an event without deleting it. Events dated today or later show as "Hosting soon".
+
+If a file has a mistake, the build stops and names the file and the problem.
 
 ### Blog boilerplate
 

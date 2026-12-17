@@ -14,6 +14,7 @@ export const metadata: Metadata = {
 
 export default async function EventsPage() {
   const events = await readEvents();
+  const first = events.all.at(-1);
 
   return (
     <main id="main-content" className="page-shell events-shell">
@@ -24,12 +25,18 @@ export default async function EventsPage() {
           <p className="events-intro">
             Workshops, panels and build nights I’ve hosted with <a href="https://techatnyu.org">Tech@NYU</a>.
           </p>
+          {first ? (
+            <p className="events-tally">
+              <span>{String(events.all.length).padStart(2, "0")}</span>
+              events since {first.term.toLowerCase()}
+            </p>
+          ) : null}
           <a className="events-luma" href="https://luma.com/user/pope">
             More on Luma <span aria-hidden="true">↗</span>
           </a>
         </aside>
         <div className="events-main">
-          <EventsBrowser events={events} />
+          <EventsBrowser {...events} />
         </div>
       </div>
     </main>

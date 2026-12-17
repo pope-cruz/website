@@ -10,7 +10,7 @@ export function EventPoster({ event }: { event: DisplayEvent }) {
     return <img className="poster-image" src={event.image} alt="" draggable={false} />;
   }
 
-  const { background = "#111311", ink = "#f3f1ea", motif = "circle" } = event.poster ?? {};
+  const { background, ink, motif } = event.poster;
   const date = new Date(`${event.date}T00:00:00Z`);
 
   return (
@@ -20,7 +20,7 @@ export function EventPoster({ event }: { event: DisplayEvent }) {
       style={{ "--poster-bg": background, "--poster-ink": ink } as CSSProperties}
     >
       <span className="poster-motif" aria-hidden="true" />
-      {event.kicker ? <span className="poster-kicker">{event.kicker}</span> : null}
+      {event.tag ? <span className="poster-kicker">{event.tag}</span> : null}
       <span className="poster-title">{event.title}</span>
       <span className="poster-foot">
         <span className="poster-date">{posterDate.format(date)}</span>
