@@ -4,7 +4,6 @@ date: 2026-02-03
 tag: Tech@NYU
 location: NYU
 link: https://www.instagram.com/techatnyu/
-featured: true
 color: orange
 motif: arcs
 ---

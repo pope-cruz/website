@@ -4,6 +4,7 @@ date: 2026-09-28
 tag: "Clay × Tech@NYU"
 location: New York
 link: https://luma.com/diwl8pcj
+featured: true
 image: diwl8pcj.png
 ---
 
