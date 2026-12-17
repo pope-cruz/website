@@ -8,4 +8,4 @@ featured: true
 image: f9om9e1q.jpg
 ---
 
-Design engineers from Block, Google Creative Lab, Google, and DAIR demo favorite work, talk craft-meets-code careers, then open Q&A. Food provided.
+Design engineers from Block, Google Creative Lab, Google, and DAIR demo favorite work, talk craft-meets-code careers, then open Q&A.

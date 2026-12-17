@@ -7,4 +7,4 @@ link: https://luma.com/q3jp764i
 image: q3jp764i.jpg
 ---
 
-Notion workshop on building a personal "Builder OS" workspace — walkthrough, build time, Insomnia Cookies and Notion swag.
+Notion workshop on building a personal "Builder OS" workspace — walkthrough, build time, and Notion swag.

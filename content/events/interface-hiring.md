@@ -7,4 +7,4 @@ link: https://luma.com/60cvrbdj
 image: 60cvrbdj.jpg
 ---
 
-YC S25 startup Interface in the room — founders on computer vision and spatial simulation, plus open roles for students. Refreshments provided.
+YC S25 startup Interface in the room — founders on computer vision and spatial simulation, plus open roles for students.

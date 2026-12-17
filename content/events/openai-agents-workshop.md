@@ -8,4 +8,4 @@ featured: true
 image: x3b7h5o5.jpg
 ---
 
-Hands-on agents workshop with the OpenAI Student Collective: bring a side project or research question, put an agent to work, laptop required.
+We brought students in to build out projects.

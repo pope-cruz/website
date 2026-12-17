@@ -8,4 +8,4 @@ featured: true
 image: diwl8pcj.png
 ---
 
-Office visit and mini panel with Clay's team on career paths in tech, in a small-group setting. Location shared after confirmation.
+Office visit and mini panel with Clay's team on career paths in tech, in a small-group setting.

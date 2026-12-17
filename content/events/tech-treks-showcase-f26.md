@@ -7,4 +7,4 @@ link: https://luma.com/c7cheq86
 image: c7cheq86.png
 ---
 
-Fall Tech Treks cohort sharing final projects — creative research turned into real-world builds. Free Raising Cane's at Leslie eLab.
+Fall Tech Treks cohort sharing final projects — creative research turned into real-world builds.

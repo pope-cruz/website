@@ -7,4 +7,4 @@ link: https://luma.com/h2xxmjbk
 image: h2xxmjbk.jpg
 ---
 
-First Hackday of the semester — open build night sponsored by Nami Matcha, with free matcha for anyone who shows up to make something.
+First Hackday of the semester — open build night sponsored by Nami Matcha for anyone who shows up to make something.

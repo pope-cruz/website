@@ -8,4 +8,4 @@ featured: true
 image: kizg7lxw.jpg
 ---
 
-Fall '26 kickoff: meet the community and hear about Tech Treks, Mentorship, Dev Team, and New York Startup Week.
+We hosted our semesterly kickoff so students could meet people and learn more about the programs we run.

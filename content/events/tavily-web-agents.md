@@ -7,4 +7,4 @@ link: https://luma.com/3o99nan6
 image: 3o99nan6.jpg
 ---
 
-Workshop with Tavily engineers on connecting agents to the web. Build an agent; best one gets Nebius merch and credits. Food provided.
+Workshop with Tavily engineers on connecting agents to the web. Build an agent; best one gets Nebius merch and credits.

@@ -8,4 +8,4 @@ featured: true
 image: 9n0g2g54.jpg
 ---
 
-Ryan Peterman (The Peterman Pod) and Ricky (Staff SWE, Google) for an unfiltered Q&A on engineering careers. Food provided.
+Ryan Peterman (The Peterman Pod) and Ricky (Staff SWE, Google) for an unfiltered Q&A on engineering careers.
