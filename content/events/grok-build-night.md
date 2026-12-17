@@ -7,4 +7,4 @@ link: https://luma.com/cu6dl3ij
 image: cu6dl3ij.png
 ---
 
-A Grok student build night at Kimmel — show up, build, and try the tools with other students.
+A Grok student build night at Kimmel — show up, build, and try the tools with other students. (Luma left the description blank.)
