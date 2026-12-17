@@ -1,6 +1,6 @@
 ---
 title: "Tech@NYU Spring '26 Kickoff"
-date: 2026-01-23
+date: 2026-02-03
 tag: Tech@NYU
 location: NYU
 link: https://www.instagram.com/techatnyu/
