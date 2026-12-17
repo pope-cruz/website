@@ -17,7 +17,7 @@ The page intentionally supports a small Markdown subset: one top-level heading, 
 
 ### Events
 
-`/events` is a curated selection of events Pope hosted with Tech@NYU — not the full Luma list. The sidebar shows the public Luma hosted count (`26 hosted on Luma · picks below`); bump that number in `app/events/page.tsx` if the profile changes.
+`/events` is a curated selection of events Pope hosted with Tech@NYU — not the full list. The sidebar tally (`35+ hosted events`) lives in `app/events/page.tsx`; update it when the overall count changes.
 
 Each event is one Markdown file in `content/events/`. To add one:
 

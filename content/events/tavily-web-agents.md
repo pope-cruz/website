@@ -1,5 +1,5 @@
 ---
-title: "Building Web Agents with Tavily - Tech@NYU Workshop Series"
+title: Building Web Agents with Tavily
 date: 2026-04-23
 tag: "Tavily × Tech@NYU"
 location: New York

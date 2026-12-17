@@ -12,9 +12,6 @@ export const metadata: Metadata = {
   openGraph: { title: "Events · Pope Cruz", description, url: "https://pope.dev/events" },
 };
 
-/** Public Luma hosted count for usr-kx4HCFDgCdec7e9 — this page is a selection, not the full list. */
-const LUMA_HOSTED_COUNT = 26;
-
 export default async function EventsPage() {
   const events = await readEvents();
 
@@ -29,8 +26,8 @@ export default async function EventsPage() {
             <a href="https://techatnyu.org">Tech@NYU</a>.
           </p>
           <p className="events-tally">
-            <span>{String(LUMA_HOSTED_COUNT).padStart(2, "0")}</span>
-            hosted on Luma · picks below
+            <span>35+</span>
+            hosted events
           </p>
           <a className="events-luma" href="https://luma.com/user/pope">
             More on Luma <span aria-hidden="true">↗</span>
