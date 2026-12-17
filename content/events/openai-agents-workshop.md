@@ -1,11 +1,11 @@
 ---
-title: Build & Research with Agents
+title: "OpenAI Student Collective x Tech@NYU: Build & Research with Agents Workshop"
 date: 2026-10-06
-tag: OpenAI × Tech@NYU
-location: NYU
+tag: "OpenAI × Tech@NYU"
+location: NYU Global Center
+link: https://luma.com/x3b7h5o5
 featured: true
-color: black
-motif: grid
+image: x3b7h5o5.jpg
 ---
 
-A hands-on workshop with OpenAI on building and researching with agents: a presentation and live demo, an hour of building, then demos from the room.
+Hands-on agents workshop with the OpenAI Student Collective: bring a side project or research question, put an agent to work, laptop required.

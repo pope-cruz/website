@@ -1,11 +1,11 @@
 ---
-title: Design Engineering Panel: Where Craft Meets Code
+title: "Design Engineering Panel: Where Craft Meets Code"
 date: 2026-10-08
-tag: Tech@NYU Panel
-location: NYU Stern
+tag: "Tech@NYU Panel"
+location: New York
+link: https://luma.com/f9om9e1q
 featured: true
-color: orange
-motif: circle
+image: f9om9e1q.jpg
 ---
 
-A panel on design engineering: what it is, how to break in, and where the field is headed. Design engineers from Google Creative Lab, Google, Block and DAIR each showed their work, then took questions from a student moderator and the room.
+Design engineers from Block, Google Creative Lab, Google, and DAIR demo favorite work, talk craft-meets-code careers, then open Q&A. Food provided.

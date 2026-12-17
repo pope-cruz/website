@@ -1,11 +1,10 @@
 ---
-title: Builder OS Workshop
+title: "Notion x Tech@NYU Builder OS Workshop"
 date: 2026-09-29
-tag: Notion × Tech@NYU
-location: NYU
-featured: true
-color: paper
-motif: stripes
+tag: "Notion × Tech@NYU"
+location: New York
+link: https://luma.com/q3jp764i
+image: q3jp764i.jpg
 ---
 
-A Notion workshop on setting up an operating system for the things you build: a short walkthrough, almost an hour of building, then demos. Insomnia Cookies kept everyone going.
+Notion workshop on building a personal "Builder OS" workspace — walkthrough, build time, Insomnia Cookies and Notion swag.
