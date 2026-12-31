@@ -1,5 +1,14 @@
+import type { Metadata } from "next";
 import { KineticName } from "@/components/kinetic-name";
 import { readIntro } from "@/lib/intro";
+
+// The canonical link lives here, not in the layout, so other pages (and the 404) don't inherit it.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
+// Rebuild the page daily so the year in the kicker rolls over without a deploy.
+export const revalidate = 86400;
 
 export default async function HomePage() {
   const intro = await readIntro();
