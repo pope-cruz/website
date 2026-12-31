@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Blog | Pope Cruz",
   description: "Writing by Pope Cruz.",
   alternates: { canonical: "/blog" },
+  openGraph: { title: "Blog | Pope Cruz", description: "Writing by Pope Cruz.", url: "/blog" },
   robots: { index: false, follow: false },
 };
 

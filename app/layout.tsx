@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const geist = localFont({
@@ -11,19 +12,16 @@ const geist = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pope.dev"),
+  metadataBase: new URL(SITE_URL),
   title: "Pope Cruz · CS student @ NYU",
   description: "CS student @ NYU working across AI products, growth, operations, and community building.",
-  alternates: {
-    canonical: "/",
-  },
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
     type: "website",
-    url: "https://pope.dev",
+    url: SITE_URL,
     siteName: "Pope Cruz",
     title: "Pope Cruz · CS student @ NYU",
     description: "CS student @ NYU working across AI products, growth, operations, and community building.",
